@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Medieval city walls -->
+  <path d="M8 48 L8 36 L12 36 L12 34 L16 34 L16 36 L20 36 L20 34 L24 34 L24 36 L24 48" fill="#d4a574" opacity="0.3"/>
+  <path d="M8 48 L8 36 L12 36 L12 34 L16 34 L16 36 L20 36 L20 34 L24 34 L24 36 L24 48"/>
+  <path d="M40 48 L40 36 L44 36 L44 34 L48 34 L48 36 L52 36 L52 34 L56 34 L56 36 L56 48" fill="#d4a574" opacity="0.3"/>
+  <path d="M40 48 L40 36 L44 36 L44 34 L48 34 L48 36 L52 36 L52 34 L56 34 L56 36 L56 48"/>
+  <!-- Central tower with peaked roof -->
+  <rect x="27" y="22" width="10" height="26" fill="#d4a574" opacity="0.4"/>
+  <rect x="27" y="22" width="10" height="26"/>
+  <path d="M25 22 L32 10 L39 22" fill="#8B4513" opacity="0.4"/>
+  <path d="M25 22 L32 10 L39 22"/>
+  <!-- Tower windows -->
+  <path d="M30 28 Q32 26 34 28 L34 32 L30 32 Z" opacity="0.5"/>
+  <path d="M30 38 Q32 36 34 38 L34 42 L30 42 Z" opacity="0.5"/>
+  <!-- Side buildings with peaked roofs -->
+  <rect x="12" y="38" width="8" height="10" fill="#d4a574" opacity="0.3"/>
+  <path d="M11 38 L16 32 L21 38" fill="#8B4513" opacity="0.3"/>
+  <path d="M11 38 L16 32 L21 38"/>
+  <rect x="44" y="38" width="8" height="10" fill="#d4a574" opacity="0.3"/>
+  <path d="M43 38 L48 32 L53 38" fill="#8B4513" opacity="0.3"/>
+  <path d="M43 38 L48 32 L53 38"/>
+  <!-- Gate -->
+  <path d="M24 48 L24 40 Q32 36 40 40 L40 48" fill="#5a3a1a" opacity="0.3"/>
+  <path d="M24 48 L24 40 Q32 36 40 40 L40 48"/>
+  <!-- Ground line -->
+  <line x1="6" y1="48" x2="58" y2="48"/>
+</svg>

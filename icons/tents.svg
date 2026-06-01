@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Back tent (smaller, behind) -->
+  <path d="M30 46 L42 28 L54 46" fill="#c4a882" opacity="0.3"/>
+  <path d="M30 46 L42 28 L54 46"/>
+  <line x1="42" y1="28" x2="42" y2="46"/>
+  <path d="M39 46 L42 38 L45 46" fill="#8B7355" opacity="0.2"/>
+  <!-- Front tent (larger, in front) -->
+  <path d="M6 48 L22 26 L38 48" fill="#c4a882" opacity="0.4"/>
+  <path d="M6 48 L22 26 L38 48"/>
+  <line x1="22" y1="26" x2="22" y2="48"/>
+  <path d="M19 48 L22 38 L25 48" fill="#8B7355" opacity="0.3"/>
+  <!-- Flag on front tent -->
+  <line x1="22" y1="26" x2="22" y2="20"/>
+  <path d="M22 20 L28 22 L22 24" fill="#8B4513" opacity="0.5" stroke-width="1"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#2d5a1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 48 L20 38 M20 42 L14 42 L20 32 L26 42 Z" fill="#3a7a2a" opacity="0.35"/>
+  <path d="M20 42 L14 42 L20 32 L26 42 Z"/>
+  <path d="M20 38 L16 38 L20 28 L24 38 Z" fill="#3a7a2a" opacity="0.35"/>
+  <path d="M20 38 L16 38 L20 28 L24 38 Z"/>
+  <line x1="20" y1="48" x2="20" y2="38"/>
+  <path d="M40 48 L40 36 M40 42 L34 42 L40 30 L46 42 Z" fill="#3a7a2a" opacity="0.35"/>
+  <path d="M40 42 L34 42 L40 30 L46 42 Z"/>
+  <path d="M40 36 L36 36 L40 26 L44 36 Z" fill="#3a7a2a" opacity="0.35"/>
+  <path d="M40 36 L36 36 L40 26 L44 36 Z"/>
+  <line x1="40" y1="48" x2="40" y2="36"/>
+  <path d="M30 48 L30 40 M30 44 L26 44 L30 36 L34 44 Z" fill="#3a7a2a" opacity="0.35"/>
+  <path d="M30 44 L26 44 L30 36 L34 44 Z"/>
+  <path d="M30 40 L27 40 L30 32 L33 40 Z" fill="#3a7a2a" opacity="0.35"/>
+  <path d="M30 40 L27 40 L30 32 L33 40 Z"/>
+  <line x1="30" y1="48" x2="30" y2="40"/>
+</svg>

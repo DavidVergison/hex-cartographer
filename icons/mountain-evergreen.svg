@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Single mountain -->
+  <path d="M12 48 L32 16 L52 48" fill="#8B7355" opacity="0.3"/>
+  <path d="M12 48 L32 16 L52 48"/>
+  <path d="M28 24 L32 16 L36 24" fill="#fff" opacity="0.6" stroke="none"/>
+  <path d="M24 36 L28 30" opacity="0.4" stroke-width="1"/>
+  <path d="M40 36 L36 30" opacity="0.4" stroke-width="1"/>
+  <!-- Evergreen trees at base -->
+  <path d="M18 48 L18 44" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M18 38 L22 44 L14 44 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M24 48 L24 43" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M24 37 L27.5 43 L20.5 43 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M44 48 L44 44" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M44 38 L48 44 L40 44 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M50 48 L50 45" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M50 40 L53 45 L47 45 Z" fill="#2a6a1a" opacity="0.4" stroke="#1a4a1a" stroke-width="1.5"/>
+</svg>

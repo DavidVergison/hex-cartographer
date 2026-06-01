@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Single hill -->
+  <path d="M12 48 Q32 22 52 48" fill="#8aaa5a" opacity="0.25"/>
+  <path d="M12 48 Q32 22 52 48"/>
+  <!-- Evergreen trees on hill -->
+  <path d="M26 44 L26 40" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M26 34 L30 40 L22 40 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M32 42 L32 37" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M32 30 L36.5 37 L27.5 37 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M38 44 L38 40" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M38 34 L42 40 L34 40 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+</svg>

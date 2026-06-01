@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Mill building body -->
+  <rect x="22" y="30" width="34" height="28" fill="#c4a882" stroke="#6d4c2a" stroke-width="2"/>
+  <!-- Roof -->
+  <polygon points="18,30 60,30 39,12" fill="#8d6e4c" stroke="#6d4c2a" stroke-width="2"/>
+  <!-- Door -->
+  <rect x="32" y="46" width="10" height="12" rx="5" fill="#6d4c2a"/>
+  <!-- Water wheel rim -->
+  <circle cx="14" cy="44" r="13" fill="none" stroke="#5a3e28" stroke-width="2"/>
+  <!-- Water wheel spokes -->
+  <line x1="14" y1="31" x2="14" y2="57" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="1"  y1="44" x2="27" y2="44" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="4.8" y1="35" x2="23.2" y2="53" stroke="#5a3e28" stroke-width="1.5"/>
+  <line x1="4.8" y1="53" x2="23.2" y2="35" stroke="#5a3e28" stroke-width="1.5"/>
+  <!-- Hub -->
+  <circle cx="14" cy="44" r="2" fill="#5a3e28"/>
+  <!-- Paddles (6 blades) -->
+  <rect x="10" y="28" width="8" height="4" rx="1" fill="#8d6e4c"/>
+  <rect x="10" y="28" width="8" height="4" rx="1" fill="#8d6e4c" transform="rotate(60 14 44)"/>
+  <rect x="10" y="28" width="8" height="4" rx="1" fill="#8d6e4c" transform="rotate(120 14 44)"/>
+  <rect x="10" y="28" width="8" height="4" rx="1" fill="#8d6e4c" transform="rotate(180 14 44)"/>
+  <rect x="10" y="28" width="8" height="4" rx="1" fill="#8d6e4c" transform="rotate(240 14 44)"/>
+  <rect x="10" y="28" width="8" height="4" rx="1" fill="#8d6e4c" transform="rotate(300 14 44)"/>
+  <!-- Water stream -->
+  <path d="M1 57 Q7 53 14 57 Q21 61 27 57" fill="none" stroke="#42a5f5" stroke-width="2" stroke-linecap="round"/>
+</svg>

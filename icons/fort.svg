@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="16" y="28" width="32" height="20" fill="#c4a882" opacity="0.4"/>
+  <rect x="16" y="28" width="32" height="20"/>
+  <!-- Creneaux -->
+  <path d="M16 28 L16 24 L19 24 L19 28 M22 28 L22 24 L25 24 L25 28 M28 28 L28 24 L31 24 L31 28 M34 28 L34 24 L37 24 L37 28 M40 28 L40 24 L43 24 L43 28 M46 28 L46 24 L48 24 L48 28"/>
+  <!-- Tours d'angle -->
+  <rect x="12" y="30" width="6" height="18" fill="#c4a882" opacity="0.3"/>
+  <rect x="12" y="30" width="6" height="18"/>
+  <rect x="46" y="30" width="6" height="18" fill="#c4a882" opacity="0.3"/>
+  <rect x="46" y="30" width="6" height="18"/>
+  <path d="M12 30 L12 27 L14 27 L14 30 M16 30 L16 27 L18 27 L18 30"/>
+  <path d="M46 30 L46 27 L48 27 L48 30 M50 30 L50 27 L52 27 L52 30"/>
+  <!-- Porte -->
+  <path d="M28 48 Q32 42 36 48"/>
+  <line x1="10" y1="48" x2="54" y2="48"/>
+</svg>

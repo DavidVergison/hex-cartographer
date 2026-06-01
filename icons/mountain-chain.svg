@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Arriere plan -->
+  <path d="M2 48 L12 26 L18 34 L24 20 L30 34 L36 24 L42 34 L48 18 L54 30 L62 48" fill="#8B7355" opacity="0.2"/>
+  <path d="M2 48 L12 26 L18 34 L24 20 L30 34 L36 24 L42 34 L48 18 L54 30 L62 48"/>
+  <!-- Neige -->
+  <path d="M22 24 L24 20 L26 24" fill="#fff" opacity="0.6" stroke="none"/>
+  <path d="M46 22 L48 18 L50 22" fill="#fff" opacity="0.6" stroke="none"/>
+  <path d="M10 30 L12 26 L14 30" fill="#fff" opacity="0.5" stroke="none"/>
+  <!-- Details -->
+  <path d="M18 34 L20 30" opacity="0.4" stroke-width="1"/>
+  <path d="M42 34 L44 28" opacity="0.4" stroke-width="1"/>
+</svg>

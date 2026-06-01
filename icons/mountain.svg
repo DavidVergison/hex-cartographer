@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Single bare mountain -->
+  <path d="M12 48 L32 16 L52 48" fill="#8B7355" opacity="0.3"/>
+  <path d="M12 48 L32 16 L52 48"/>
+  <!-- Snow cap -->
+  <path d="M28 24 L32 16 L36 24" fill="#fff" opacity="0.6" stroke="none"/>
+  <!-- Detail lines -->
+  <path d="M24 36 L28 30" opacity="0.4" stroke-width="1"/>
+  <path d="M40 36 L36 30" opacity="0.4" stroke-width="1"/>
+</svg>

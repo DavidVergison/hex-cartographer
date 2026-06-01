@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Main house with thatched roof -->
+  <rect x="22" y="36" width="14" height="12" fill="#d4a574" opacity="0.4"/>
+  <rect x="22" y="36" width="14" height="12"/>
+  <path d="M19 36 L29 24 L39 36" fill="#8B6914" opacity="0.4"/>
+  <path d="M19 36 L29 24 L39 36"/>
+  <!-- Chimney -->
+  <rect x="33" y="26" width="3" height="6" fill="#8B7355" opacity="0.4"/>
+  <rect x="33" y="26" width="3" height="6"/>
+  <!-- Door -->
+  <path d="M27 48 Q29 44 31 48" fill="#5a3a1a" opacity="0.3"/>
+  <path d="M27 48 Q29 44 31 48"/>
+  <!-- Small window -->
+  <rect x="24" y="39" width="3" height="3" opacity="0.5"/>
+  <!-- Secondary smaller cottage -->
+  <rect x="44" y="40" width="10" height="8" fill="#d4a574" opacity="0.3"/>
+  <rect x="44" y="40" width="10" height="8"/>
+  <path d="M42 40 L49 34 L56 40" fill="#8B6914" opacity="0.3"/>
+  <path d="M42 40 L49 34 L56 40"/>
+  <!-- Fence/palisade -->
+  <line x1="8" y1="48" x2="8" y2="42" stroke-width="1.5" opacity="0.4"/>
+  <line x1="12" y1="48" x2="12" y2="42" stroke-width="1.5" opacity="0.4"/>
+  <line x1="16" y1="48" x2="16" y2="42" stroke-width="1.5" opacity="0.4"/>
+  <line x1="7" y1="44" x2="17" y2="44" stroke-width="1" opacity="0.3"/>
+  <!-- Ground line -->
+  <line x1="6" y1="48" x2="58" y2="48"/>
+</svg>

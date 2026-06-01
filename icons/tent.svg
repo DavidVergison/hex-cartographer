@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Single tent -->
+  <path d="M14 48 L32 22 L50 48" fill="#c4a882" opacity="0.4"/>
+  <path d="M14 48 L32 22 L50 48"/>
+  <!-- Center line and opening -->
+  <line x1="32" y1="22" x2="32" y2="48"/>
+  <path d="M28 48 L32 36 L36 48" fill="#8B7355" opacity="0.3"/>
+  <!-- Flag on top -->
+  <line x1="32" y1="22" x2="32" y2="16"/>
+  <path d="M32 16 L38 18 L32 20" fill="#8B4513" opacity="0.5" stroke-width="1"/>
+</svg>

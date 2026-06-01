@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cartographer — Editeur de Cartes Hexagonales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Toolbar -->
+<div id="toolbar">
+  <h1>Cartographer</h1>
+  <div class="toolbar-sep"></div>
+
+  <button class="tb-btn" id="btn-undo" title="Annuler (Ctrl+Z)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h10a5 5 0 0 1 0 10H9"/><path d="M3 10l4-4M3 10l4 4"/></svg>
+    Annuler
+  </button>
+  <button class="tb-btn" id="btn-redo" title="Refaire (Ctrl+Y)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10H11a5 5 0 0 0 0 10h4"/><path d="M21 10l-4-4M21 10l-4 4"/></svg>
+    Refaire
+  </button>
+
+  <div class="toolbar-sep"></div>
+
+  <div id="filename-controls">
+    <label>Fichier :</label>
+    <input type="text" id="filename-input" value="ma-carte" placeholder="nom du fichier">
+    <span class="filename-suffix">.carte.json</span>
+  </div>
+
+  <button class="tb-btn" id="btn-save" title="Sauvegarder (Ctrl+S)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+    Sauvegarder
+  </button>
+  <button class="tb-btn" id="btn-load" title="Charger">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    Charger
+  </button>
+  <button class="tb-btn" id="btn-export" title="Exporter en PNG">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+    Exporter PNG
+  </button>
+
+  <div class="spacer"></div>
+
+  <div id="grid-size-controls">
+    <label>Colonnes</label>
+    <input type="number" id="grid-cols" value="30" min="5" max="200">
+    <label>Lignes</label>
+    <input type="number" id="grid-rows" value="24" min="5" max="200">
+    <button class="tb-btn" id="btn-resize">Redimensionner</button>
+  </div>
+</div>
+
+<!-- Sidebar -->
+<div id="sidebar">
+  <!-- Mode -->
+  <div class="panel">
+    <div class="panel-title">Mode</div>
+    <div class="mode-grid">
+      <button class="mode-btn active" data-mode="color">Couleur</button>
+      <button class="mode-btn" data-mode="icon">Icone</button>
+      <button class="mode-btn" data-mode="route">Route</button>
+      <button class="mode-btn" data-mode="river">Riviere</button>
+      <button class="mode-btn" data-mode="label">Etiquette</button>
+    </div>
+  </div>
+
+  <!-- Colors -->
+  <div class="panel" id="panel-colors">
+    <div class="panel-title">Couleurs</div>
+    <div class="color-grid" id="color-grid"></div>
+    <div id="custom-color-row">
+      <label>Personnalisee :</label>
+      <input type="color" id="custom-color-input" value="#f4e8c1">
+    </div>
+  </div>
+
+  <!-- Icons -->
+  <div class="panel" id="panel-icons" style="display:none;">
+    <div class="panel-title">Icones</div>
+    <div class="icon-grid" id="icon-grid"></div>
+  </div>
+
+  <!-- Route hint -->
+  <div class="panel" id="panel-route-hint" style="display:none;">
+    <div class="panel-title">Routes</div>
+    <p class="mode-hint">Cliquez sur un hexagone de depart, puis sur les hexagones suivants pour tracer une route. Clic droit ou Echap pour terminer le trace.</p>
+  </div>
+
+  <!-- River hint -->
+  <div class="panel" id="panel-river-hint" style="display:none;">
+    <div class="panel-title">Rivieres</div>
+    <p class="mode-hint">Cliquez sur un hexagone de depart, puis sur les hexagones suivants pour tracer une riviere. Clic droit ou Echap pour terminer le trace.</p>
+  </div>
+
+  <!-- Label hint -->
+  <div class="panel" id="panel-label-hint" style="display:none;">
+    <div class="panel-title">Etiquettes</div>
+    <p class="mode-hint">Cliquez sur un hexagone pour ajouter une etiquette. Glissez une etiquette pour la deplacer. Double-clic pour modifier le texte. Clic droit pour supprimer.</p>
+  </div>
+
+  <!-- Hex size -->
+  <div class="panel">
+    <div class="panel-title">Taille hex</div>
+    <div class="hex-size-row">
+      <label>Rayon</label>
+      <input type="range" id="hex-size-slider" min="16" max="60" value="32">
+      <span class="size-val" id="hex-size-val">32</span>
+    </div>
+  </div>
+</div>
+
+<!-- Canvas -->
+<div id="canvas-wrap">
+  <canvas id="map-canvas"></canvas>
+</div>
+
+<div id="coords">--</div>
+<input type="file" id="file-input" accept=".json,.carto">
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

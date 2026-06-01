@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#3a2a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Three hills -->
+  <path d="M6 48 Q18 28 30 48" fill="#8aaa5a" opacity="0.25"/>
+  <path d="M6 48 Q18 28 30 48"/>
+  <path d="M24 48 Q38 24 52 48" fill="#8aaa5a" opacity="0.25"/>
+  <path d="M24 48 Q38 24 52 48"/>
+  <path d="M36 48 Q48 32 58 48" fill="#8aaa5a" opacity="0.2"/>
+  <path d="M36 48 Q48 32 58 48"/>
+  <!-- Evergreen trees -->
+  <path d="M16 44 L16 41" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M16 36 L19 41 L13 41 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M21 44 L21 42" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M21 38 L23.5 42 L18.5 42 Z" fill="#2a6a1a" opacity="0.4" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M36 42 L36 38" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M36 32 L39.5 38 L32.5 38 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M42 43 L42 40" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M42 35 L45 40 L39 40 Z" fill="#2a6a1a" opacity="0.5" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M49 45 L49 43" stroke="#1a4a1a" stroke-width="1.5"/>
+  <path d="M49 39 L51.5 43 L46.5 43 Z" fill="#2a6a1a" opacity="0.4" stroke="#1a4a1a" stroke-width="1.5"/>
+</svg>
